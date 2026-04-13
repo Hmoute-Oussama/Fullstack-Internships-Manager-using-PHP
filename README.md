@@ -49,7 +49,10 @@ CREATE TABLE documents (
 );
 ```
 
-4. Configurer la connexion à la base de données dans `db.php`
+4. Configurer la connexion à la base de données :
+   - Copier `db.example.php` vers `db.php`
+   - Modifier les variables d'environnement ou les valeurs dans `db.php` selon votre configuration
+   - Ou définir les variables d'environnement : DB_HOST, DB_NAME, DB_USER, DB_PASS
 5. S'assurer que le dossier `uploads/` est accessible en écriture
 
 ## Sécurité
