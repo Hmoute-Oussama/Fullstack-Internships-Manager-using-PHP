@@ -1,0 +1,100 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #f0f2f5; color: #333; }
+
+ 
+.navbar { display:flex; justify-content:space-between; align-items:center; background:#2d3436; padding:14px 32px; }
+.nav-logo { color:#fff; font-size:18px; font-weight:bold; text-decoration:none; }
+.nav-links { display:flex; align-items:center; gap:20px; }
+.nav-links a { color:#dfe6e9; text-decoration:none; font-size:14px; }
+.nav-links a:hover { color:#fff; }
+.nav-user { color:#b2bec3; font-size:13px; }
+.btn-logout { background:#e17055; color:#fff !important; padding:6px 14px; border-radius:6px; }
+
+ 
+.container { max-width:1100px; margin:32px auto; padding:0 20px; }
+.page-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+h1 { font-size:24px; color:#2d3436; }
+h2 { font-size:18px; margin-bottom:12px; }
+
+ 
+.btn-primary { background:#0984e3; color:#fff; padding:10px 20px; border-radius:8px; text-decoration:none; font-size:14px; border:none; cursor:pointer; }
+.btn-primary:hover { background:#074f8a; }
+.btn-reset { color:#636e72; font-size:13px; }
+
+ 
+.auth-page { display:flex; justify-content:center; align-items:center; min-height:100vh; }
+.auth-card { background:#fff; padding:40px; border-radius:12px; width:380px; box-shadow:0 4px 20px rgba(0,0,0,.08); }
+.auth-card h1 { margin-bottom:24px; text-align:center; }
+.auth-card input { width:100%; padding:12px; margin-bottom:14px; border:1px solid #ddd; border-radius:8px; font-size:15px; }
+.auth-card button { width:100%; padding:12px; background:#0984e3; color:#fff; border:none; border-radius:8px; font-size:16px; cursor:pointer; }
+.auth-card p { text-align:center; margin-top:16px; font-size:14px; }
+.error   { background:#fff0f0; color:#d63031; padding:10px; border-radius:6px; margin-bottom:12px; }
+.success { background:#f0fff4; color:#00b894; padding:10px; border-radius:6px; margin-bottom:12px; }
+
+ 
+.stat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:16px; margin-bottom:32px; }
+.stat-card { background:#fff; padding:20px; border-radius:12px; text-align:center; border-left:4px solid #b2bec3; }
+.stat-card .stat-num { display:block; font-size:36px; font-weight:bold; }
+.stat-card span:last-child { color:#636e72; font-size:13px; }
+.stat-card.accepted { border-color:#00b894; } .stat-card.accepted .stat-num { color:#00b894; }
+.stat-card.refused  { border-color:#d63031; } .stat-card.refused  .stat-num { color:#d63031; }
+.stat-card.pending  { border-color:#fdcb6e; } .stat-card.pending  .stat-num { color:#e67e22; }
+.stat-card.sent     { border-color:#0984e3; } .stat-card.sent     .stat-num { color:#0984e3; }
+.chart-box { background:#fff; padding:24px; border-radius:12px; max-width:400px; margin-bottom:32px; }
+ 
+.reminder-box { background:#fff8e1; border-left:4px solid #fdcb6e; padding:16px 20px; border-radius:8px; margin-bottom:24px; }
+.reminder-item { padding:8px 0; border-bottom:1px solid #ffeaa7; font-size:14px; }
+.reminder-item:last-child { border:none; }
+.date { color:#b2bec3; font-size:12px; margin:0 8px; }
+
+ 
+.filter-bar { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px; background:#fff; padding:16px; border-radius:10px; }
+.filter-bar input, .filter-bar select { padding:9px 12px; border:1px solid #ddd; border-radius:7px; font-size:14px; }
+.filter-bar input[type="text"] { flex:1; min-width:180px; }
+.filter-bar button { background:#0984e3; color:#fff; border:none; padding:9px 18px; border-radius:7px; cursor:pointer; }
+
+ 
+.cards-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+.app-card { background:#fff; border-radius:12px; padding:18px; border-left:5px solid #b2bec3; }
+.app-card.acceptée { border-color:#00b894; background:#f0fff8; }
+.app-card.refusée  { border-color:#d63031; background:#fff5f5; }
+.app-card.en\ attente { border-color:#fdcb6e; background:#fffbf0; }
+.app-card.envoyée  { border-color:#74b9ff; background:#f0f8ff; }
+.card-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+.card-pos  { color:#636e72; font-size:14px; margin-bottom:6px; }
+.card-date { font-size:12px; color:#b2bec3; }
+.card-followup { font-size:12px; color:#e17055; margin-top:4px; }
+.card-actions { margin-top:14px; display:flex; gap:10px; font-size:13px; }
+.card-actions a { color:#0984e3; text-decoration:none; }
+.card-actions a.danger { color:#d63031; }
+
+ 
+.badge { font-size:11px; padding:3px 10px; border-radius:20px; font-weight:600; text-transform:uppercase; }
+.badge.acceptée    { background:#00b894; color:#fff; }
+.badge.refusée     { background:#d63031; color:#fff; }
+.badge.en\ attente { background:#fdcb6e; color:#7a5700; }
+.badge.envoyée     { background:#74b9ff; color:#003a7a; }
+
+ 
+.form-card { background:#fff; padding:28px; border-radius:12px; max-width:580px; }
+.form-card label { display:block; font-size:13px; font-weight:600; color:#636e72; margin-bottom:5px; margin-top:14px; }
+.form-card input, .form-card select, .form-card textarea {
+    width:100%; padding:11px; border:1px solid #ddd; border-radius:8px; font-size:15px; }
+.form-card button { margin-top:20px; }
+.form-card a { margin-left:16px; color:#636e72; font-size:14px; }
+
+ 
+.app-detail { background:#fff; padding:24px; border-radius:12px; margin-bottom:24px; border-left:6px solid #b2bec3; }
+.app-detail.acceptée { border-color:#00b894; }
+.app-detail.refusée  { border-color:#d63031; }
+.app-detail.en\ attente { border-color:#fdcb6e; }
+.app-detail.envoyée  { border-color:#74b9ff; }
+.app-detail h1 { margin-bottom:10px; }
+.app-detail p { margin-top:8px; font-size:15px; color:#636e72; }
+.notes-box { background:#f8f9fa; border-radius:8px; padding:14px; margin-top:16px; }
+.section { background:#fff; padding:20px; border-radius:12px; margin-bottom:20px; }
+.doc-item { padding:8px 0; border-bottom:1px solid #f0f0f0; font-size:14px; }
+.upload-form { display:flex; gap:10px; margin-top:16px; flex-wrap:wrap; align-items:center; }
+.upload-form select, .upload-form input { padding:8px; border:1px solid #ddd; border-radius:7px; }
+.upload-form button { background:#00b894; color:#fff; border:none; padding:9px 16px; border-radius:7px; cursor:pointer; }
+.empty { color:#b2bec3; text-align:center; padding:40px; font-size:16px; }
